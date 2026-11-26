@@ -45,8 +45,9 @@ const jugadores = [
      * Borra a Steve usando findIndex + splice.
      */
     const borrar = () => {
-        const indice = jugadores.findIndex(j => j.nombre === "Steve")
-        jugadores.splice(indice, 1);
+        const indice = jugadores.findIndex(j => j.nombre === "aaaaa")
+        if (indice !== -1)
+            jugadores.splice(indice, 1);
     }
     borrar();
     console.log(jugadores);

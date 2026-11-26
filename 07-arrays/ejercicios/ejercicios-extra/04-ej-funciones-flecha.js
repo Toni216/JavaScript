@@ -39,11 +39,6 @@
     /**
      * Escribe en una línea crearJugador(nombre), que devuelva { nombre: nombre, nivel: 1 }
      */
-    const crearJugador = nombre => {
-        return {
-            nombre,
-            nivel: 1
-        }
-    }
+    const crearJugador = nombre => ({nombre, nivel: 1})
     console.log(crearJugador("Toni"))
 }

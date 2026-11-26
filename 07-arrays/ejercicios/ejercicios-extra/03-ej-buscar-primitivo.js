@@ -51,4 +51,5 @@ const versiones = ["1.19.2", "1.20.1", "1.19.2", "1.21"];
         }
         return lista;
     }
+    console.log(quitarVersion(versiones, "1.20.1"))
 }

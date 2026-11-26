@@ -35,7 +35,7 @@
      * Con const pack = ["Create", "Jade"];, mete "Sodium" e "Iris" en la posición 1 con una sola llamada.
      */
     const pack = ["Create", "Jade"];
-    pack.splice(1, 0, ["Sodium", "Iris"])
+    pack.splice(1, 0, "Sodium", "Iris")
     console.log(pack[1])
 }
 
