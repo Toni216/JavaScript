@@ -9,7 +9,7 @@ const mods = [
 
 // 3.1
 const buscarPorNombre = (mods, nombre) => {
-    return mods.find(mod => mod.nombre === nombre)?.id;
+    return mods.find(mod => mod.nombre === nombre);
 }
 
 console.log(buscarPorNombre(mods, "Sodium"))
@@ -24,9 +24,7 @@ console.log(posicionPorId(mods, 5))
 console.log(posicionPorId(mods, 99))
 
 // 3.3
-const hayInactivos = mods => mods.some(m => {
-    return m.activo;
-})
+const hayInactivos = mods => mods.some(m => !m.activo);
 
 const todosCompatibles = (mods, version) => {
     return mods.every(m => 

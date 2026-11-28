@@ -39,35 +39,40 @@ console.log(totalDescargas(mods));
 console.log(totalDescargas([]));
 
 // 4.4
-const descargasActivos = mods => {
-    const suma = mods.filter(m => m.activo === true)
-    .map((mod) => mod.descargas)
-    .reduce((acc, el) => {
-        return acc + el;
-    }, 0)
-    return suma; 
-}
+const descargasActivos = mods => 
+    mods.filter(m => m.activo === true)
+    .reduce((acc, el) => acc + el.descargas , 0);
+
 
 console.log(descargasActivos(mods))
 
 // 4.5
 const masDescargado = mods => {
-    if (!Array.isArray(mods) || mods.length <= 0) {
+    if (mods.length === 0) {
         return null
     }
 
-    const max = mods.map((mod) => ({
-        nombre: mod.nombre, descargas: mod.descargas 
-    }))
-    .reduce((max, actual) => max.descargas > actual.descargas ? max : actual);
-    return max.nombre;
+    return mods.reduce((max, m) => (m.descargas > max.descargas ? m : max))
 }
 
+console.log(masDescargado(mods));   // { id: 3, nombre: "Sodium", ... }
+console.log(masDescargado([]));     // null
+
 // 4.6
-const conEtiqueta = mods.map(m => ({...m, popular: m.descargas >= 10000 ? true : false}))
+const conEtiqueta = mods => mods.map(m => ({...m, popular: m.descargas >= 10000 }))
 console.log(conEtiqueta)
 
+console.log(conEtiqueta(mods).map(m => m.popular));   // [true, false, true, false, true, false]
+console.log("popular" in mods[0]);                     // false
+
 // 4.7
-const lista = mods.map(m => `<li>${m.nombre} (${m.descargas})`);
-const html = lista.map(l => `<ul>${l}</ul>`)
-console.log(html)
+const listaHtml = lista => {
+  const items = lista
+    .filter(m => m.activo && m.version === "1.20.1")
+    .map(m => `<li>${m.nombre} (${m.descargas})</li>`)
+    .join("");
+  return `<ul>${items}</ul>`;
+};
+
+console.log(listaHtml(mods));
+// <ul><li>PrefixTag (12500)</li><li>Sodium (45000)</li></ul>
