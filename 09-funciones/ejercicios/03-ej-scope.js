@@ -32,7 +32,8 @@
     entrar();
     entrar();
     console.log(jugadores); // 0 x 2. Pensé que sería 2, pero por la pregunta fallé. 
-    // No sé porque es mala idea, porque hace llamar muchas veces a la función supongo.
+    // Es una mala idea porque la función toca una variable de fuera, 
+    // lo suyo sería que se declarase dentro una variable propia para no cambiar el contenido de la otra.
 }
 
 { // 3.5
@@ -42,5 +43,6 @@
         }
         return etiqueta; // al estar declarado en un if no devuelve nada realmente.
     }
-    console.log(revisar(5000)); // Error V
+    // console.log(revisar(5000)); // Error V
+    // se soluciona declarando la variable dentro de function pero fuera del if.
 }

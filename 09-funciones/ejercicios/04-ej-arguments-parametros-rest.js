@@ -33,14 +33,14 @@
      */
     const logMods = (titulo, ...mods) => {
         for (const mod of mods) {
-            console.log(titulo, mod)
+            console.log(titulo, mod);
         }
-    }
+    };
 
     logMods("Forge:", "Create", "Jade");
 }
 
-{
+{ // 4.5
     /**
      * Con const lista = ["Sodium", "Iris"];,
      * llama a logMods para que imprima Fabric: Sodium y Fabric: Iris. 
@@ -48,11 +48,11 @@
      */
     const logMods = (titulo, mods) => {
         for (const mod of mods) {
-            console.log(titulo, mod)
+            return titulo, mod;
         }
     }
 
-    logMods("Fabric:", ["Sodium", "Iris"])
+    console.log(logMods("Fabric:", ["Sodium", "Iris"]));
 
     // La diferencia es que ... simplemente mete todo lo que haya a partir de eso en un array nuevo.
 }

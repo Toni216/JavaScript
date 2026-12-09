@@ -1,15 +1,15 @@
 { // 5.1
-    /** g   111 1
+    /** 
      * Escribe crearMod(nombre, loader, version) 
      * con loader por defecto "forge" y 
      * version por defecto "1.20.1". Devuelve un string.
      */
     function crearMod(nombre, loader = "forge", version = "1.20.1") {
-        console.log(`${nombre} (${loader} ${version})`)
+        return `${nombre} (${loader} ${version})`;
     }
     crearMod("Create");
-    crearMod("Sodium", "fabric")
-    crearMod("Iris", "fabric", "1.21")
+    crearMod("Sodium", "fabric");
+    crearMod("Iris", "fabric", "1.21");
 }
 
 { // 5.2
