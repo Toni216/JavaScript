@@ -17,7 +17,7 @@
         return "hola";
     };
     console.log(saludar()); // hola V
-    console.log(hola()); // error V
+    // console.log(hola()); // error V
 }
 
 { // 1.3
