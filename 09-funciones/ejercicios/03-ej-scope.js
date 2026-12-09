@@ -26,12 +26,13 @@
 
 { // 3.4
     let jugadores = 0;
+    
     function entrar(numero) {
-        let num = numero;
-        return num++;
+        return numero + 1;
     }
-    entrar(jugadores);
-    entrar(jugadores);
+    
+    jugadores = entrar(jugadores);
+    jugadores = entrar(jugadores);
     console.log(jugadores); // 0 x 2. Pensé que sería 2, pero por la pregunta fallé.
     // Es una mala idea porque la función toca una variable de fuera, 
     // lo suyo sería que haya una función que reciba el parámetro y devuelva el nuevo.

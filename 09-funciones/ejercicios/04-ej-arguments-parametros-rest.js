@@ -50,11 +50,11 @@
 
     const logMods = (titulo, mods) => {
         for (const mod of mods) {
-            return titulo, mod;
+            console.log(titulo, mod);
         }
-    }
+    };
 
-    console.log(logMods("Fabric:", ...lista));
+    logMods("Fabric:", ...lista);
 
     // La diferencia es que ... simplemente mete todo lo que haya a partir de eso en un array nuevo.
 }
