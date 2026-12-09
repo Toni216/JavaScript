@@ -48,7 +48,7 @@
      */
     const lista = ["Sodium", "Iris"];
 
-    const logMods = (titulo, mods) => {
+    const logMods = (titulo, ...mods) => {
         for (const mod of mods) {
             console.log(titulo, mod);
         }
