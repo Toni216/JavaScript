@@ -7,9 +7,9 @@
     function crearMod(nombre, loader = "forge", version = "1.20.1") {
         return `${nombre} (${loader} ${version})`;
     }
-    crearMod("Create");
-    crearMod("Sodium", "fabric");
-    crearMod("Iris", "fabric", "1.21");
+    console.log(crearMod("Create"));
+    console.log(crearMod("Sodium", "fabric"));
+    console.log(crearMod("Iris", "fabric", "1.21"));
 }
 
 { // 5.2

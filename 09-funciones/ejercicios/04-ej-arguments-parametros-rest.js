@@ -46,13 +46,15 @@
      * llama a logMods para que imprima Fabric: Sodium y Fabric: Iris. 
      * ¿Qué diferencia hay entre los ... de la llamada y los de la definición?
      */
+    const lista = ["Sodium", "Iris"];
+
     const logMods = (titulo, mods) => {
         for (const mod of mods) {
             return titulo, mod;
         }
     }
 
-    console.log(logMods("Fabric:", ["Sodium", "Iris"]));
+    console.log(logMods("Fabric:", ...lista));
 
     // La diferencia es que ... simplemente mete todo lo que haya a partir de eso en un array nuevo.
 }
