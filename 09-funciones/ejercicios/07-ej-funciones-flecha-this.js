@@ -28,7 +28,8 @@
             });
         },
     };
-    // pack.listar(); // Apocalipsis: Create Apocalipsis: Jade X Error. No sé porqué, no entiendo nada del código xd
+    // pack.listar(); // Apocalipsis: Create Apocalipsis: Jade X Error. 
+    // Básicamente el this aquí no funciona, tiene que ser una arrow function para que apunte arriba dentro de pack.
 }
 
 {

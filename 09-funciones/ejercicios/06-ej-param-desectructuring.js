@@ -54,9 +54,9 @@
     // console.log(info2()); // undefined X Error
 
     function info2({ nombre = "sin nombre"} = {}) {
-        return `${nombre}`;
+        return nombre;
     }
-    console.log(info2()); // undefined X Error
+    console.log(info2()); 
     console.log(info2({}));
     console.log(info2({ nombre: "Jade" }));
 }
