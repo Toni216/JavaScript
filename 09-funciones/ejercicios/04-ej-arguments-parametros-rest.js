@@ -56,8 +56,7 @@
 
     logMods("Fabric:", ...lista);
 
-    // La diferencia es que ... simplemente mete todo lo que haya a partir de eso en un array nuevo.
-    // ... en las llamadas mete todo dentro de un nuevo array. tipo const arrayNuevo = [ [], ...arrayAntiguo] 
-    // y tiene todo el array antiguo y así cuando modificas el nuevo no tocas el antiguo.
+    // En la llamada `(titulo, ...mods)`: el spread (...) el spread reparte el array en argumentos sueltos.
+    // En la definición `logMods("Fabric:", ...lista)`
 }
 
