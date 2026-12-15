@@ -1,3 +1,5 @@
+"use strict";
+
 { // 8.1
     /**
      * Predecir
@@ -91,11 +93,12 @@
             throw new Error(`Elemento ${el} no es un número.`)
         }
         return acc + el;
-    });
+    }, 0);
     }
     try {
         console.log(sumaTodo(["Rajoy", 2]));
     } catch (e) {
-        console.log(e.message); // Elemento Rajoy no es un número. X Rajoy2 ???
+        console.log(e.message); // Elemento Rajoy no es un número. X Rajoy2
+        // Reduce no tenía ningún iniciador, al añadir el ", 0" queda solucionado.
     }
 }
