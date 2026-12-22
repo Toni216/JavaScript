@@ -50,7 +50,7 @@
      */
     /**
      * a) aqui si no entiendo mal, sería algo como mod.actualizar(this.version)
-     * yo creo que aquí this mira al objeto que va antes del punto y mete una version nueva (?)
+     * yo creo que aquí this mira al objeto que va antes del punto y mete una version nueva
      * aqui this vale mod
      */
     /**
