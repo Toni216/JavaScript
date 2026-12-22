@@ -40,7 +40,7 @@
     // Básicamente al no poner new es una llamada normal y this es undefined, no pudiendo añadir nombre.
 }
 
-{
+{ // 9.4
     /**
      * Resume en tu archivo, con tus palabras, qué vale this en estos cuatro casos:
      *  a) dentro de un método llamado como objeto.metodo()
@@ -50,12 +50,11 @@
      */
     /**
      * a) aqui si no entiendo mal, sería algo como mod.actualizar(this.version)
-     * yo creo que aquí this mira al padre mod y mete una version nueva (?)
-     * aqui this vale lo que valga en el padre
+     * yo creo que aquí this mira al objeto que va antes del punto y mete una version nueva (?)
+     * aqui this vale mod
      */
     /**
-     * b) de nuevo, si no entiendo mal, debería valer lo mismo, tipo si es mod(nombre) { this.nombre = nombre }
-     * debería ser lo mismo (?)
+     * b) aqui this vale undefined al tener use strict
      */
     /**
      * c) aquí this se encarga de poner un nombre a un objeto nuevo. (nombre o cualquier valor obviamente)
